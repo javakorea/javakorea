@@ -6,9 +6,19 @@
 그리드·폼·레이아웃·MDI·문서 뷰어(PDF·HWP)를 **HTML 속성만으로** 선언하는 프론트엔드 프레임워크입니다.
 백엔드 언어에 종속되지 않고, React·Vue·WebSquare 프로젝트에서도 씁니다. **MIT 라이선스.**
 
-- 📦 저장소: [javakorea/moca-engine](https://github.com/javakorea/moca-engine)
+- 📦 저장소: [javakorea/moca-engine](https://github.com/javakorea/moca-engine) — 엔진 · MOCA Studio(웹 IDE) · AI 코딩 도구용 MCP 서버
 - 🌐 홈페이지: [teammoca.co.kr](https://teammoca.co.kr/)
 - 📖 문서: [가이드](https://teammoca.co.kr/vendor/moca/docs/moca-guide.html) · [API](https://teammoca.co.kr/vendor/moca/docs/moca-api.html)
+
+#### 📚 함께 공개한 프로젝트
+
+| 프로젝트 | 설명 |
+|---|---|
+| [moca-anyview](https://github.com/javakorea/moca-anyview) | 브라우저 문서 뷰어 — PDF·오피스·**한글(HWPX·HWP)**·ZIP 을 설치 없이 ([데모](https://javakorea.github.io/moca-anyview/demo/)) |
+| [moca-react](https://github.com/javakorea/moca-react) | 업무용 React 컴포넌트 11종 + MOCA React Studio |
+| [MOCAVUE](https://github.com/javakorea/MOCAVUE) | 업무용 Vue 3 컴포넌트 11종 + MOCA Vue Studio |
+| [moca-intellisense](https://github.com/javakorea/moca-intellisense) | MOCA 화면 개발용 VS Code 확장 |
+| [MOCAGUARD](https://github.com/javakorea/MOCAGUARD) | 내부 업무 시스템 앞단 보안 게이트웨이(OTP·잠금·접속기록) |
 
 #### ❤ 후원
 MOCA 가 도움이 되셨다면 후원으로 개발을 응원해 주세요.
