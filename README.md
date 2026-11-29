@@ -20,6 +20,15 @@
 | [moca-intellisense](https://github.com/javakorea/moca-intellisense) | MOCA 화면 개발용 VS Code 확장 |
 | [MOCAGUARD](https://github.com/javakorea/MOCAGUARD) | 내부 업무 시스템 앞단 보안 게이트웨이(OTP·잠금·접속기록) |
 
+#### 홈페이지 포트폴리오
+
+| 프로젝트 | 소개 | 데모 |
+|---|---|---|
+| [뷰티루프](https://github.com/javakorea/beauty-loop-community) | 사진 중심 뷰티 SNS 커뮤니티 | [데모 보기](https://teammoca.co.kr/system/homepage/portfolio/beauty-loop/index.html) |
+| [검정고시 종합포털](https://github.com/javakorea/gosi-portal-jsp) | 시험 일정과 응시 안내를 담은 JSP 포털 | [데모 보기](https://teammoca.co.kr/system/homepage/portfolio/gosi-portal/index.jsp) |
+
+[팀모카 포트폴리오 전체 보기](https://teammoca.co.kr/system/homepage/portfolio.html)
+
 #### ❤ 후원
 MOCA 가 도움이 되셨다면 후원으로 개발을 응원해 주세요.
 후원금은 유지보수와 새 컴포넌트 개발에 쓰입니다.
