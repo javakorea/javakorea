@@ -19,6 +19,7 @@
 | [MOCAVUE](https://github.com/javakorea/MOCAVUE) | 업무용 Vue 3 컴포넌트 11종 + MOCA Vue Studio |
 | [moca-intellisense](https://github.com/javakorea/moca-intellisense) | MOCA 화면 개발용 VS Code 확장 |
 | [MOCAGUARD](https://github.com/javakorea/MOCAGUARD) | 내부 업무 시스템 앞단 보안 게이트웨이(OTP·잠금·접속기록) |
+| [moca-board](https://github.com/javakorea/moca-board) | JSP·서블릿 사이트에 JAR 하나로 넣어 쓰는 게시판 — 그누보드7 게시판 기능 범위(시작 단계) |
 
 #### 홈페이지 포트폴리오
 
