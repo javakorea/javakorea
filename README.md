@@ -26,7 +26,7 @@
 | 프로젝트 | 소개 | 데모 |
 |---|---|---|
 | [뷰티루프](https://github.com/javakorea/beauty-loop-community) | 사진 중심 뷰티 SNS 커뮤니티 | [데모 보기](https://teammoca.co.kr/system/homepage/portfolio/beauty-loop/index.html) |
-| [뷰티루프 · 그누보드5판](https://github.com/javakorea/beauty-loop-gnuboard) | 그누보드5(PHP·MariaDB) 위에 피드·팔로우·투표·답변 채택·신고·기록/챌린지·관리자를 얹은 뷰티 SNS | [포트폴리오](https://teammoca.co.kr/system/homepage/portfolio.html) |
+| [뷰티루프 · 그누보드5판](https://github.com/javakorea/beauty-loop-gnuboard) | 그누보드5(PHP·MariaDB) 위에 피드·팔로우·투표·답변 채택·신고·기록/챌린지·관리자를 얹은 뷰티 SNS | [데모 보기](https://mocaphp.mycafe24.com/) |
 | [검정고시 종합포털](https://github.com/javakorea/gosi-portal-jsp) | 시험 일정과 응시 안내를 담은 JSP 포털 | [데모 보기](https://teammoca.co.kr/system/homepage/portfolio/gosi-portal/index.jsp) |
 
 [팀모카 포트폴리오 전체 보기](https://teammoca.co.kr/system/homepage/portfolio.html)
